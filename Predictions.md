@@ -14,3 +14,4 @@
 | 11 |T1|02.11.2019|Konyaspor|Genclerbirligi|2,15| 1 - 1 |   |
 | 12 |T1|02.11.2019|Alanyaspor|Buyuksehyr|1,95| 0 - 0 |   |
 | 13 |T1|04.11.2019|Ankaragucu|Gaziantep|1,8| 1 - 2 | ✓ |
+|    |  |          |          |         |   |       |10/13|
