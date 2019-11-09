@@ -12,7 +12,7 @@
 | 9 |G1|09.11.2019|OFI Crete|PAOK|1,7|         |   |
 | 10 |I1|10.11.2019|Juventus|Milan|1,8|         |   |
 | 11 |I1|08.11.2019|Sassuolo|Bologna|1,66| 3 - 1 | ✓ |
-| 12 |I2|09.11.2019|Pisa|Spezia|2,15|         |   |
+| 12 |I2|09.11.2019|Pisa|Spezia|2,15| 3 - 2 | ✓ |
 | 13 |SP1|10.11.2019|Betis|Sevilla|1,8|         |   |
 | 14 |T1|10.11.2019|Goztep|Yeni Malatyaspor|1,95|         |   |
 | 15 |T1|09.11.2019|Rizespor|Antalyaspor|1,95|         |   |
