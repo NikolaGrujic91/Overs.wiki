@@ -1,7 +1,7 @@
 ## 08.11.2019
 |   | League | Date | Home team | Away team | Over odd | Result |   |
 |---|--------|------|-----------|-----------|----------|--------|---|
-| 1 |B1|09.11.2019|Charleroi|Eupen|1,9|         |   |
+| 1 |B1|09.11.2019|Charleroi|Eupen|1,9| 1 - 0 |   |
 | 2 |E1|10.11.2019|Cardiff|Bristol City|1,8|         |   |
 | 3 |E1|09.11.2019|Millwall|Charlton|2,1| 2 - 1 | ✓ |
 | 4 |E1|09.11.2019|Reading|Luton|1,72| 3 - 0 | ✓ |
@@ -9,7 +9,7 @@
 | 6 |E0|09.11.2019|Southampton|Everton|1,9| 1 - 2 | ✓ |
 | 7 |D1|08.11.2019|FC Koln|Hoffenheim|1,61| 1 - 2 | ✓ |
 | 8 |D1|10.11.2019|Freiburg|Ein Frankfurt|1,66|         |   |
-| 9 |G1|09.11.2019|OFI Crete|PAOK|1,7|         |   |
+| 9 |G1|09.11.2019|OFI Crete|PAOK|1,7| 0 - 1 |   |
 | 10 |I1|10.11.2019|Juventus|Milan|1,8|         |   |
 | 11 |I1|08.11.2019|Sassuolo|Bologna|1,66| 3 - 1 | ✓ |
 | 12 |I2|09.11.2019|Pisa|Spezia|2,15| 3 - 2 | ✓ |
