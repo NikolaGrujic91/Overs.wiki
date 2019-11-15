@@ -17,7 +17,7 @@
 | 14 |T1|10.11.2019|Goztep|Yeni Malatyaspor|1,95| 1 - 1 |   |
 | 15 |T1|09.11.2019|Rizespor|Antalyaspor|1,95| 1 - 0 |   |
 | 16 |T1|09.11.2019|Sivasspor|Konyaspor|2| 2 - 0 |   |
-|   |        |      |           |           |          |        |   |
+|   |        |      |           |           |          |        |8/16|
 
 
 ## 01.11.2019
